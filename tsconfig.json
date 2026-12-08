@@ -23,6 +23,7 @@
     },
     "allowImportingTsExtensions": true,
     "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
     "noEmit": true
   },
   "exclude": ["dist"]
