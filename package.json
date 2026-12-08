@@ -33,5 +33,6 @@
     "typescript": "^7.0.2",
     "@types/express": "^4.17.21"
   },
-  "description": "ColorForge \u2014 Color Design & System Studio"
+  "description": "ColorForge \u2014 Color Design & System Studio",
+  "license": "MIT"
 }
