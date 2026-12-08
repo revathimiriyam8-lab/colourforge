@@ -29,6 +29,7 @@ export default defineConfig(() => {
         },
       },
     ],
+    // Path aliases for clean module imports
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
