@@ -46,6 +46,7 @@ export function rgbToHex({ r, g, b }: RGB): string {
   return `#${toByte(r)}${toByte(g)}${toByte(b)}`;
 }
 
+/** Formats a HEX color with an alpha value as RGBA CSS. */
 export function hexWithAlpha(hex: string, alpha: number): string {
   const base = normalizeHex(hex) ?? '#7C5CFA';
   const aByte = clamp(Math.round(alpha * 255), 0, 255)
@@ -55,6 +56,7 @@ export function hexWithAlpha(hex: string, alpha: number): string {
   return `${base}${aByte}`;
 }
 
+/** Converts RGB channels to HSL. */
 export function rgbToHsl({ r, g, b }: RGB): HSL {
   const rn = clamp(r, 0, 255) / 255;
   const gn = clamp(g, 0, 255) / 255;
@@ -90,6 +92,7 @@ export function rgbToHsl({ r, g, b }: RGB): HSL {
   };
 }
 
+/** Converts HSL values to RGB channels. */
 export function hslToRgb({ h, s, l }: HSL): RGB {
   const hn = wrapHue(h) / 360;
   const sn = clamp(s, 0, 100) / 100;
@@ -120,6 +123,7 @@ export function hslToRgb({ h, s, l }: HSL): RGB {
   };
 }
 
+/** Converts RGB channels to HSV. */
 export function rgbToHsv({ r, g, b }: RGB): HSV {
   const rn = clamp(r, 0, 255) / 255;
   const gn = clamp(g, 0, 255) / 255;
