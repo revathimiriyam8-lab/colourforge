@@ -22,6 +22,7 @@
   --color-lavender-700: #5132C7;
 }
 
+/* Base typography and layout resets */
 @layer base {
   html,
   body,
