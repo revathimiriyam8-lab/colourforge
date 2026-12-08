@@ -152,6 +152,7 @@ function escapeXml(str: string): string {
     .replace(/"/g, '&quot;');
 }
 
+/** Generates a downloadable SVG swatch specification chart. */
 export function generateSvgChart(
   title: string,
   subtitle: string,
@@ -213,6 +214,7 @@ export function generateSvgChart(
 </svg>`;
 }
 
+/** Renders a high-resolution PNG swatch sheet onto an HTML5 canvas. */
 export function renderPngSheetToCanvas(
   canvas: HTMLCanvasElement,
   title: string,
