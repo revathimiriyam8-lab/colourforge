@@ -18,3 +18,10 @@ View your app in AI Studio: https://ai.studio/apps/e92af3df-53f5-478f-a282-95601
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Features
+
+- Interactive Color Wheel & Harmony Engine
+- Palette Generator & Curated Library
+- Gradient Studio & WCAG Accessibility Lab
+- Design Tokens & Multi-Format Export (CSS, SCSS, JSON, SVG, PNG)
