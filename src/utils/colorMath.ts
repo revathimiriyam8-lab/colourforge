@@ -1,14 +1,17 @@
 import type { CMYK, HarmonyRule, HSL, HSV, RGB, RGBA } from '../types/colorforge';
 
+/** Clamps a numeric value between min and max. */
 export function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value));
 }
 
+/** Wraps a hue angle into the [0, 360) range. */
 export function wrapHue(h: number): number {
   const mod = h % 360;
   return mod < 0 ? mod + 360 : mod;
 }
 
+/** Normalizes 3- or 6-digit HEX strings to uppercase #RRGGBB. */
 export function normalizeHex(input: string): string | null {
   const cleaned = input.trim().replace(/^#/, '');
   if (/^[0-9a-fA-F]{3}$/.test(cleaned)) {
@@ -26,6 +29,7 @@ export function normalizeHex(input: string): string | null {
   return null;
 }
 
+/** Converts a HEX color string to RGB channels. */
 export function hexToRgb(hex: string): RGB {
   const norm = normalizeHex(hex) ?? '#7C5CFA';
   const clean = norm.slice(1);
