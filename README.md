@@ -25,3 +25,9 @@ View your app in AI Studio: https://ai.studio/apps/e92af3df-53f5-478f-a282-95601
 - Palette Generator & Curated Library
 - Gradient Studio & WCAG Accessibility Lab
 - Design Tokens & Multi-Format Export (CSS, SCSS, JSON, SVG, PNG)
+
+## Scripts
+
+- `npm run dev` — Start Vite development server
+- `npm run build` — Build production bundle
+- `npm run lint` — Run TypeScript type check (`tsc --noEmit`)
