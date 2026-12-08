@@ -516,11 +516,13 @@ export function adjustLightness(hex: string, delta: number): string {
   });
 }
 
+/** Returns the 180-degree complementary HEX color. */
 export function getComplementaryHex(hex: string): string {
   const hsl = hexToHsl(hex);
   return hslToHex({ h: wrapHue(hsl.h + 180), s: hsl.s, l: hsl.l });
 }
 
+/** Generates a palette of HEX colors for a given harmony rule. */
 export function generateHarmonyHexes(
   baseHex: string,
   rule: HarmonyRule,
@@ -644,6 +646,7 @@ export function generateHarmonyHexes(
 /**
  * Generates a vibrant, studio-curated random base color hex.
  */
+/** Generates a balanced, studio-friendly random HEX color. */
 export function randomStudioHex(): string {
   const h = Math.floor(Math.random() * 360);
   const s = 48 + Math.floor(Math.random() * 40);
@@ -699,6 +702,7 @@ const STUDIO_PIGMENTS: NamedPigment[] = [
   { name: 'Glacier Mist', hex: '#D9EFF7' },
 ];
 
+/** Finds the nearest curated color name for a HEX value. */
 export function getNearestColorName(hex: string): string {
   const target = hexToRgb(hex);
   let best = STUDIO_PIGMENTS[0];
