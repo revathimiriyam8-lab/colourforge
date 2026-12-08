@@ -465,6 +465,7 @@ export function suggestAccessibleColor(
   return bgLum > 0.5 ? '#1D0E23' : '#FFFFFF';
 }
 
+/** Linearly interpolates between two HEX colors. */
 export function mixColors(hex1: string, hex2: string, weight = 0.5): string {
   const c1 = hexToRgb(hex1);
   const c2 = hexToRgb(hex2);
@@ -476,6 +477,7 @@ export function mixColors(hex1: string, hex2: string, weight = 0.5): string {
   });
 }
 
+/** Generates a ramp of lighter tints toward white. */
 export function generateTints(hex: string, count = 7): string[] {
   const result: string[] = [];
   for (let i = 0; i < count; i++) {
@@ -485,6 +487,7 @@ export function generateTints(hex: string, count = 7): string[] {
   return result;
 }
 
+/** Generates a ramp of darker shades toward black. */
 export function generateShades(hex: string, count = 7): string[] {
   const result: string[] = [];
   for (let i = 0; i < count; i++) {
@@ -494,6 +497,7 @@ export function generateShades(hex: string, count = 7): string[] {
   return result;
 }
 
+/** Generates a ramp of muted tones toward neutral gray. */
 export function generateTones(hex: string, count = 7): string[] {
   const result: string[] = [];
   for (let i = 0; i < count; i++) {
