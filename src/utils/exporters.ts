@@ -58,6 +58,7 @@ export function exportAsCss(
   return lines.join('\n');
 }
 
+/** Exports palette colors or design tokens as SCSS variables. */
 export function exportAsScss(
   title: string,
   colors: PaletteColor[],
@@ -91,6 +92,7 @@ export function exportAsScss(
   return lines.join('\n');
 }
 
+/** Exports palette colors or design tokens in W3C Design Tokens JSON format. */
 export function exportAsJson(
   title: string,
   colors: PaletteColor[],
