@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+/* ColorForge design tokens & palette variables */
 @theme {
   --font-display: "Bricolage Grotesque", system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
