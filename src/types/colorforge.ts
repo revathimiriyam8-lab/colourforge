@@ -1,3 +1,4 @@
+/** Available workspace module identifiers. */
 export type ModuleId =
   | 'dashboard'
   | 'generator'
@@ -10,6 +11,7 @@ export type ModuleId =
   | 'library'
   | 'export';
 
+/** Color harmony generation rule. */
 export type HarmonyRule =
   | 'complementary'
   | 'analogous'
@@ -19,12 +21,14 @@ export type HarmonyRule =
   | 'tetradic'
   | 'custom';
 
+/** Red, Green, Blue color channels (0-255). */
 export interface RGB {
   r: number; // 0-255
   g: number; // 0-255
   b: number; // 0-255
 }
 
+/** RGB color with alpha channel (0-1). */
 export interface RGBA extends RGB {
   a: number; // 0-1
 }
