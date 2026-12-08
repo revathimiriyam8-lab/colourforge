@@ -272,15 +272,18 @@ export function formatHsl(hsl: HSL): string {
   return `hsl(${hsl.h}, ${hsl.s}%, ${hsl.l}%)`;
 }
 
+/** Formats HSL and alpha as a CSS hsla() string. */
 export function formatHsla(hsl: HSL, alpha: number): string {
   const a = Number(clamp(alpha, 0, 1).toFixed(2));
   return `hsla(${hsl.h}, ${hsl.s}%, ${hsl.l}%, ${a})`;
 }
 
+/** Formats HSV values as a human-readable string. */
 export function formatHsv(hsv: HSV): string {
   return `hsv(${hsv.h}°, ${hsv.s}%, ${hsv.v}%)`;
 }
 
+/** Formats CMYK values as a human-readable string. */
 export function formatCmyk(cmyk: CMYK): string {
   return `cmyk(${cmyk.c}%, ${cmyk.m}%, ${cmyk.y}%, ${cmyk.k}%)`;
 }
@@ -288,6 +291,7 @@ export function formatCmyk(cmyk: CMYK): string {
 /**
  * Parses HEX, rgb(), rgba(), hsl(), hsla(), hsv(), or cmyk() strings into hex + alpha.
  */
+/** Parses HEX, RGB/RGBA, or HSL/HSLA strings into HEX and alpha. */
 export function parseAnyColor(input: string): { hex: string; alpha: number } | null {
   const trimmed = input.trim();
   if (!trimmed) return null;
