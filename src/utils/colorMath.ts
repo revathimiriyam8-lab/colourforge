@@ -243,18 +243,22 @@ export function hexToHsv(hex: string): HSV {
   return rgbToHsv(hexToRgb(hex));
 }
 
+/** Converts HSV values to a HEX color string. */
 export function hsvToHex(hsv: HSV): string {
   return rgbToHex(hsvToRgb(hsv));
 }
 
+/** Converts a HEX color string to CMYK percentages. */
 export function hexToCmyk(hex: string): CMYK {
   return rgbToCmyk(hexToRgb(hex));
 }
 
+/** Converts CMYK percentages to a HEX color string. */
 export function cmykToHex(cmyk: CMYK): string {
   return rgbToHex(cmykToRgb(cmyk));
 }
 
+/** Formats an RGB object as a CSS rgb() string. */
 export function formatRgb(rgb: RGB): string {
   return `rgb(${rgb.r}, ${rgb.g}, ${rgb.b})`;
 }
