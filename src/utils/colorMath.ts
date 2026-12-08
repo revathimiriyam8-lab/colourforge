@@ -192,6 +192,7 @@ export function hsvToRgb({ h, s, v }: HSV): RGB {
   };
 }
 
+/** Converts RGB channels to CMYK percentages. */
 export function rgbToCmyk({ r, g, b }: RGB): CMYK {
   const rn = clamp(r, 0, 255) / 255;
   const gn = clamp(g, 0, 255) / 255;
@@ -214,6 +215,7 @@ export function rgbToCmyk({ r, g, b }: RGB): CMYK {
   };
 }
 
+/** Converts CMYK percentages to RGB channels. */
 export function cmykToRgb({ c, m, y, k }: CMYK): RGB {
   const cn = clamp(c, 0, 100) / 100;
   const mn = clamp(m, 0, 100) / 100;
@@ -227,10 +229,12 @@ export function cmykToRgb({ c, m, y, k }: CMYK): RGB {
   };
 }
 
+/** Converts a HEX color string to HSL. */
 export function hexToHsl(hex: string): HSL {
   return rgbToHsl(hexToRgb(hex));
 }
 
+/** Converts HSL values to a HEX color string. */
 export function hslToHex(hsl: HSL): string {
   return rgbToHex(hslToRgb(hsl));
 }
