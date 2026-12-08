@@ -43,12 +43,14 @@ export interface HSLA extends HSL {
   a: number; // 0-1
 }
 
+/** Hue, Saturation, Value color representation. */
 export interface HSV {
   h: number; // 0-360
   s: number; // 0-100
   v: number; // 0-100
 }
 
+/** Cyan, Magenta, Yellow, Key (Black) print color channels. */
 export interface CMYK {
   c: number; // 0-100
   m: number; // 0-100
@@ -56,6 +58,7 @@ export interface CMYK {
   k: number; // 0-100
 }
 
+/** Single color entry within a palette. */
 export interface PaletteColor {
   id: string;
   hex: string;
@@ -63,6 +66,7 @@ export interface PaletteColor {
   locked?: boolean;
 }
 
+/** Named color palette with harmony metadata. */
 export interface Palette {
   id: string;
   name: string;
