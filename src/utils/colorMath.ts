@@ -384,6 +384,7 @@ export function getRelativeLuminance(hex: string): number {
 /**
  * Exact WCAG 2.1 Contrast Ratio (1.0 to 21.0)
  */
+/** Computes WCAG 2.1 contrast ratio between two HEX colors. */
 export function getContrastRatio(hex1: string, hex2: string): number {
   const l1 = getRelativeLuminance(hex1);
   const l2 = getRelativeLuminance(hex2);
@@ -392,6 +393,7 @@ export function getContrastRatio(hex1: string, hex2: string): number {
   return (lighter + 0.05) / (darker + 0.05);
 }
 
+/** WCAG 2.1 compliance evaluation result. */
 export interface WcagResult {
   ratio: number;
   aaNormal: boolean; // >= 4.5
@@ -402,6 +404,7 @@ export interface WcagResult {
   grade: 'AAA' | 'AA' | 'AA Large' | 'Fail';
 }
 
+/** Evaluates foreground/background contrast against WCAG AA and AAA. */
 export function evaluateWcag(fg: string, bg: string): WcagResult {
   const ratio = getContrastRatio(fg, bg);
   const aaNormal = ratio >= 4.5;
@@ -421,6 +424,7 @@ export function evaluateWcag(fg: string, bg: string): WcagResult {
 /**
  * Returns optimal high-contrast text ink (#27152E or #FFFFFF) for a given swatch background.
  */
+/** Selects dark or light ink for optimal readability on bgHex. */
 export function getReadableInk(bgHex: string): string {
   const darkPlum = '#27152E';
   const white = '#FFFFFF';
