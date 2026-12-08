@@ -98,6 +98,7 @@ export interface SavedGradient {
   createdAt: string;
 }
 
+/** Semantic category for a design token. */
 export type TokenCategory =
   | 'Brand'
   | 'Surface'
@@ -106,6 +107,7 @@ export type TokenCategory =
   | 'Accent'
   | 'Semantic';
 
+/** Named design token mapped to a HEX color. */
 export interface DesignToken {
   id: string;
   name: string; // e.g. brand-primary
@@ -115,6 +117,7 @@ export interface DesignToken {
   projectId?: string;
 }
 
+/** Client or product project grouping palettes and tokens. */
 export interface StudioProject {
   id: string;
   name: string;
@@ -124,6 +127,7 @@ export interface StudioProject {
   updatedAt: string;
 }
 
+/** Starred color saved in the user's favorites. */
 export interface FavoriteColor {
   id: string;
   hex: string;
