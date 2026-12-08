@@ -3,6 +3,7 @@ node_modules/
 build/
 dist/
 coverage/
+# OS, logs & environment files
 .DS_Store
 *.log
 .env*
