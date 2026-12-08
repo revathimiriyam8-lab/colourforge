@@ -11,6 +11,7 @@ import {
   slugifyName,
 } from './colorMath';
 
+/** Exports palette colors or design tokens as CSS custom properties. */
 export function exportAsCss(
   title: string,
   colors: PaletteColor[],
