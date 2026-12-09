@@ -57,6 +57,7 @@ export const AccessibilityLabView: React.FC = () => {
     showToast(`Adjusted foreground to ${suggested} (${newRatio}:1)`, suggested);
   };
 
+  /** WCAG AA/AAA compliance matrix items */
   const checks = [
     { label: 'WCAG AA Normal Text', threshold: '≥ 4.5:1', passed: wcag.aaNormal },
     { label: 'WCAG AA Large Text (18pt / 14pt Bold)', threshold: '≥ 3.0:1', passed: wcag.aaLarge },
