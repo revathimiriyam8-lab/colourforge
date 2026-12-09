@@ -192,6 +192,7 @@ export const HarmonyEngineView: React.FC = () => {
     };
   };
 
+  /** Saves the generated harmony nodes as a library palette. */
   const handleSaveHarmony = () => {
     const paletteColors = nodes.map((n, idx) => ({
       id: `hm-${Date.now().toString(36)}-${idx}`,
