@@ -234,6 +234,7 @@ export const DashboardView: React.FC = () => {
             </div>
           </section>
 
+          {/* Saved gradient previews */}
           {/* Recently Used Gradients */}
           <section className="space-y-4">
             <div className="flex items-center justify-between">
