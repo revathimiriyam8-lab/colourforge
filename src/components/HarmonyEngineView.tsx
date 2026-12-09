@@ -212,6 +212,7 @@ export const HarmonyEngineView: React.FC = () => {
     setWorkingPalette(paletteColors, rule);
   };
 
+  /** Pins the current harmony snapshot for side-by-side comparison. */
   const pinToSlot = (slot: 'A' | 'B') => {
     const snapshot = {
       label: `${rule} · ${baseH}°`,
