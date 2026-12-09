@@ -147,6 +147,7 @@ export const LibraryView: React.FC = () => {
     e.target.value = '';
   };
 
+  /** Imports palettes from pasted JSON text. */
   const handlePasteImport = () => {
     const res = importPalettesJson(importText);
     if (res.error) {
