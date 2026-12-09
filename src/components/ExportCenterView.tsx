@@ -13,6 +13,7 @@ import {
   triggerFileDownload,
 } from '../utils/exporters';
 
+/** Supported export output formats. */
 type ExportFormat = 'css' | 'scss' | 'json' | 'svg' | 'png';
 
 export const ExportCenterView: React.FC = () => {
