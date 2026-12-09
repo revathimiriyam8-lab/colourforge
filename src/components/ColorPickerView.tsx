@@ -138,6 +138,7 @@ export const ColorPickerView: React.FC = () => {
     }
   };
 
+  /** Synchronizes RGB channel slider changes across all models. */
   const handleRgbChange = (channel: 'r' | 'g' | 'b', val: number) => {
     const nextRgb = { ...rgb, [channel]: clamp(val || 0, 0, 255) };
     const nextHex = rgbToHex(nextRgb);
