@@ -12,6 +12,7 @@ import {
   wrapHue,
 } from '../utils/colorMath';
 
+/** Geometric color wheel harmony rules. */
 const WHEEL_RULES: { id: Exclude<HarmonyRule, 'custom'>; label: string; description: string }[] = [
   { id: 'complementary', label: 'Complementary', description: 'Opposite hues (180°) for bold visual contrast' },
   { id: 'analogous', label: 'Analogous', description: 'Adjacent hues creating natural editorial warmth' },
