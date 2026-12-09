@@ -328,6 +328,7 @@ const StudioShell: React.FC = () => {
   );
 };
 
+/** Root ColorForge application component wrapped in StudioProvider. */
 export default function App() {
   return (
     <StudioProvider>
