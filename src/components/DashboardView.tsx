@@ -45,6 +45,7 @@ export const DashboardView: React.FC = () => {
   const [projSummary, setProjSummary] = useState('');
   const [projAccent, setProjAccent] = useState('#7C5CFA');
 
+  /** Handles new studio project form submission. */
   const handleCreateProject = (e: React.FormEvent) => {
     e.preventDefault();
     if (!projName.trim()) return;
