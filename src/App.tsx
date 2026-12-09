@@ -27,6 +27,7 @@ import { TokenStudioView } from './components/TokenStudioView';
 import { StudioProvider, useStudio } from './context/StudioContext';
 import type { ModuleId } from './types/colorforge';
 
+/** Sidebar navigation group definition. */
 interface NavGroup {
   heading: string;
   items: { id: ModuleId; label: string; icon: React.ReactNode }[];
