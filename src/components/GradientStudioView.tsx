@@ -227,6 +227,7 @@ export const GradientStudioView: React.FC = () => {
     });
   };
 
+  /** Generates and downloads an SVG representation of the gradient. */
   const exportGradientSvg = () => {
     const rad = ((angle - 90) * Math.PI) / 180;
     const x1 = 50 - Math.cos(rad) * 50;
