@@ -42,6 +42,7 @@ export const AccessibilityLabView: React.FC = () => {
     setBgText(fg);
   };
 
+  /** Adjusts foreground lightness to satisfy the target contrast ratio. */
   const applyAccessibleFix = (targetRatio: number) => {
     const suggested = suggestAccessibleColor(fg, bg, targetRatio);
     setFg(suggested);
