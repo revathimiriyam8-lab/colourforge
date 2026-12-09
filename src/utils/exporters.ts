@@ -355,6 +355,7 @@ export function renderPngSheetToCanvas(
   });
 }
 
+/** Triggers a browser download for a text or SVG file. */
 export function triggerFileDownload(
   content: string,
   filename: string,
@@ -371,6 +372,7 @@ export function triggerFileDownload(
   URL.revokeObjectURL(url);
 }
 
+/** Exports an HTML5 canvas as a downloadable PNG image. */
 export function triggerCanvasPngDownload(
   canvas: HTMLCanvasElement,
   filename: string
