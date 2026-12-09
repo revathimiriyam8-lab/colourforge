@@ -5,6 +5,7 @@ import type { GradientStop, SavedGradient } from '../types/colorforge';
 import { buildGradientCss, clamp, randomStudioHex } from '../utils/colorMath';
 import { triggerFileDownload } from '../utils/exporters';
 
+/** Curated studio gradient presets. */
 const GRADIENT_PRESETS: Omit<SavedGradient, 'id' | 'createdAt'>[] = [
   {
     name: 'Lavender Silk Dawn',
