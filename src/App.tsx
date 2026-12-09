@@ -118,6 +118,7 @@ const StudioShell: React.FC = () => {
     }
   };
 
+  /** Shared sidebar navigation markup for desktop and mobile drawers. */
   const SidebarContent = (
     <div className="flex flex-col h-full">
       {/* Brand Mark */}
