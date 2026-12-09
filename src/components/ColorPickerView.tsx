@@ -97,6 +97,7 @@ export const ColorPickerView: React.FC = () => {
     ctx.fillRect(0, 0, w, h);
   }, [hsv.h]);
 
+  /** Updates saturation and value from pointer coordinates on the SV canvas. */
   const updateSvFromPointer = useCallback(
     (clientX: number, clientY: number) => {
       const canvas = canvasRef.current;
