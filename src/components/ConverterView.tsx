@@ -24,6 +24,7 @@ import {
   parseAnyColor,
 } from '../utils/colorMath';
 
+/** Universal color format converter and shade/tint/tone ramp calculator. */
 export const ConverterView: React.FC = () => {
   const { state, setActiveColor, inspectColor, copyText } = useStudio();
 
