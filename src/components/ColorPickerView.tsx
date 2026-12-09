@@ -167,6 +167,7 @@ export const ColorPickerView: React.FC = () => {
     commitHex(nextHex);
   };
 
+  /** Updates active alpha opacity channel. */
   const handleAlphaChange = (nextAlpha: number) => {
     const a = Number(clamp(nextAlpha, 0, 1).toFixed(2));
     setAlpha(a);
