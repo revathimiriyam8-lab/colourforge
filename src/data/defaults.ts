@@ -123,6 +123,7 @@ export const INITIAL_STATE: ColorForgeState = {
     { id: 'fav-5', hex: '#E8A838', name: 'Marigold Ink', addedAt: '2026-12-05T14:10:00Z' },
     { id: 'fav-6', hex: '#C7B8FF', name: 'Soft Lavender', addedAt: '2026-12-05T09:00:00Z' },
   ],
+  /** Starter multi-stop gradients */
   gradients: [
     {
       id: 'grad-1',
