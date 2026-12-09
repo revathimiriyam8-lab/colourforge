@@ -58,6 +58,7 @@ interface StudioContextValue {
 
 const StudioContext = createContext<StudioContextValue | null>(null);
 
+/** Generates a unique identifier with a semantic prefix. */
 function makeId(prefix: string): string {
   return `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
 }
@@ -86,6 +87,7 @@ function loadInitialState(): ColorForgeState {
   }
 }
 
+/** Provides ColorForge workspace state and persistence to the app. */
 export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [state, setState] = useState<ColorForgeState>(loadInitialState);
   const [activeModule, setActiveModule] = useState<ModuleId>('dashboard');
