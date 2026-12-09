@@ -92,6 +92,7 @@ const StudioShell: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  /** Renders the active ColorForge studio module. */
   const renderModule = () => {
     switch (activeModule) {
       case 'dashboard':
