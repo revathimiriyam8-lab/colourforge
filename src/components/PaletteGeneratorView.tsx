@@ -166,6 +166,7 @@ export const PaletteGeneratorView: React.FC = () => {
     setWorkingPalette(copy, harmony);
   };
 
+  /** Removes an unlocked swatch from the working palette. */
   const removeSwatch = (id: string) => {
     if (state.workingPalette.length <= 3) {
       showToast('Palettes require at least 3 colors');
