@@ -14,12 +14,14 @@ import type {
 } from '../types/colorforge';
 import { getNearestColorName, normalizeHex } from '../utils/colorMath';
 
+/** Ephemeral toast notification payload. */
 interface ToastMessage {
   id: string;
   text: string;
   swatchHex?: string;
 }
 
+/** Public API exposed by StudioContext. */
 interface StudioContextValue {
   state: ColorForgeState;
   activeModule: ModuleId;
