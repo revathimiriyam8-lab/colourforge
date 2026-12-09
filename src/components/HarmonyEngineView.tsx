@@ -184,6 +184,7 @@ export const HarmonyEngineView: React.FC = () => {
     };
   }, [updateFromWheelPointer]);
 
+  /** Converts polar hue/saturation coordinates to SVG percentage positions. */
   const polarToPercent = (h: number, s: number) => {
     const rad = ((h - 90) * Math.PI) / 180;
     const r = (clamp(s, 0, 100) / 100) * 50;
