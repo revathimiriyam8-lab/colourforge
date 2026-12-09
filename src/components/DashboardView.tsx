@@ -437,6 +437,7 @@ export const DashboardView: React.FC = () => {
 
         {/* Right Column: Favorite Colors + Design Activity */}
         <div className="xl:col-span-4 bg-white divide-y divide-[#E6DFD3]">
+          {/* Quick-copy favorite color swatches */}
           {/* Favorite Colors */}
           <section className="p-5 space-y-4">
             <div className="flex items-center justify-between">
