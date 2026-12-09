@@ -352,6 +352,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     [showToast]
   );
 
+  /** Removes a saved gradient by ID. */
   const deleteGradient = useCallback(
     (id: string) => {
       setState((prev) => ({
@@ -363,6 +364,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     [showToast]
   );
 
+  /** Adds a new design token to the studio system. */
   const addToken = useCallback(
     (token: Omit<DesignToken, 'id'>) => {
       const created: DesignToken = { ...token, id: makeId('tok') };
