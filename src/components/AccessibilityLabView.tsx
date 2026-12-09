@@ -34,6 +34,7 @@ export const AccessibilityLabView: React.FC = () => {
     if (norm) setBg(norm);
   };
 
+  /** Swaps foreground and background colors. */
   const swapColors = () => {
     setFg(bg);
     setFgText(bg);
