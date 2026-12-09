@@ -213,6 +213,7 @@ export const GradientStudioView: React.FC = () => {
     setActiveStopId(cloned[0].id);
   };
 
+  /** Persists the current gradient configuration to studio state. */
   const handleSave = () => {
     saveGradient({
       name: name.trim() || 'Untitled Gradient',
