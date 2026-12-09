@@ -187,6 +187,7 @@ export const GradientStudioView: React.FC = () => {
     setActiveStopId(newStop.id);
   };
 
+  /** Removes a stop while enforcing a minimum of two stops. */
   const removeStop = (id: string) => {
     if (stops.length <= 2) {
       showToast('A gradient requires at least 2 stops');
