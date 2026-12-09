@@ -80,6 +80,7 @@ export const ConverterView: React.FC = () => {
   const shades = generateShades(hex, rampSteps);
   const tones = generateTones(hex, rampSteps);
 
+  /** Computed lightness step variations */
   const lighterDarker = [
     { label: `+${variationStep * 2}%`, hex: adjustLightness(hex, variationStep * 2) },
     { label: `+${variationStep}%`, hex: adjustLightness(hex, variationStep) },
