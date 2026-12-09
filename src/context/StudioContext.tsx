@@ -436,6 +436,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     [showToast]
   );
 
+  /** Creates a new studio project entry. */
   const addProject = useCallback(
     (project: Omit<StudioProject, 'id' | 'updatedAt'>): StudioProject => {
       const created: StudioProject = {
@@ -464,6 +465,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     [showToast]
   );
 
+  /** Deletes a studio project by ID. */
   const deleteProject = useCallback(
     (id: string) => {
       setState((prev) => ({
