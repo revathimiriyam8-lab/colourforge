@@ -137,6 +137,7 @@ export const PaletteGeneratorView: React.FC = () => {
     regeneratePalette(fresh, harmony, swatchCount, true);
   };
 
+  /** Toggles lock state on a palette swatch. */
   const toggleLock = (id: string) => {
     setWorkingPalette(
       state.workingPalette.map((c) => (c.id === id ? { ...c, locked: !c.locked } : c)),
