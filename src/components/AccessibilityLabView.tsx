@@ -9,6 +9,7 @@ import {
   suggestAccessibleColor,
 } from '../utils/colorMath';
 
+/** WCAG 2.1 contrast checker and accessible color remediation lab. */
 export const AccessibilityLabView: React.FC = () => {
   const { state, logActivity, showToast } = useStudio();
 
