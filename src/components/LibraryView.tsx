@@ -111,6 +111,7 @@ export const LibraryView: React.FC = () => {
     });
   };
 
+  /** Downloads the entire palette library as a JSON file. */
   const handleExportLibraryJson = () => {
     const payload = JSON.stringify(
       {
