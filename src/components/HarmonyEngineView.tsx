@@ -144,6 +144,7 @@ export const HarmonyEngineView: React.FC = () => {
     }
   }, [baseH, baseS, baseL, rule, spread]);
 
+  /** Updates base hue and saturation from pointer coordinates on the wheel. */
   const updateFromWheelPointer = useCallback(
     (clientX: number, clientY: number) => {
       const container = wheelContainerRef.current;
