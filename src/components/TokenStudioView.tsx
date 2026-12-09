@@ -8,6 +8,7 @@ import { exportAsCss, exportAsJson, triggerFileDownload } from '../utils/exporte
 /** Supported semantic design token categories. */
 const CATEGORIES: TokenCategory[] = ['Brand', 'Surface', 'Text', 'Border', 'Accent', 'Semantic'];
 
+/** Design token manager with live CSS/JSON code preview. */
 export const TokenStudioView: React.FC = () => {
   const {
     state,
