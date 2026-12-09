@@ -100,6 +100,7 @@ export const ExportCenterView: React.FC = () => {
 
   const baseFile = slugifyName(resolvedSource.title);
 
+  /** Downloads the currently previewed export format. */
   const handleDownload = () => {
     if (format === 'css') {
       triggerFileDownload(cssOutput, `${baseFile}.css`, 'text/css');
