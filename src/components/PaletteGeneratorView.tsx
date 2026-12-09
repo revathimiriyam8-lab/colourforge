@@ -129,6 +129,7 @@ export const PaletteGeneratorView: React.FC = () => {
     }
   };
 
+  /** Randomizes the base seed color while preserving locked swatches. */
   const handleRandomize = () => {
     const fresh = randomStudioHex();
     setBaseHex(fresh);
