@@ -477,6 +477,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     [showToast]
   );
 
+  /** Parses and imports palettes from a JSON payload. */
   const importPalettesJson = useCallback(
     (rawJson: string): { imported: number; error?: string } => {
       try {
@@ -604,6 +605,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   );
 };
 
+/** Hook to access the ColorForge StudioContext. */
 export function useStudio(): StudioContextValue {
   const ctx = useContext(StudioContext);
   if (!ctx) throw new Error('useStudio must be used inside StudioProvider');
