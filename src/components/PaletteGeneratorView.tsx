@@ -30,6 +30,7 @@ import {
   randomStudioHex,
 } from '../utils/colorMath';
 
+/** Harmony generation modes available in the palette generator. */
 const HARMONY_OPTIONS: { id: HarmonyRule; label: string }[] = [
   { id: 'complementary', label: 'Complementary' },
   { id: 'analogous', label: 'Analogous' },
