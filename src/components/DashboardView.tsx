@@ -25,6 +25,7 @@ function formatRelativeTime(iso: string): string {
   return `${days}d ago`;
 }
 
+/** Studio overview dashboard with metrics, palettes, gradients, and projects. */
 export const DashboardView: React.FC = () => {
   const {
     state,
