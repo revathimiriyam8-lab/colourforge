@@ -131,6 +131,7 @@ export const ExportCenterView: React.FC = () => {
       ? jsonOutput
       : svgOutput;
 
+  /** Format switcher tab definitions */
   const formatTabs: { id: ExportFormat; label: string; icon: React.ReactNode }[] = [
     { id: 'css', label: 'CSS', icon: <FileCode2 className="w-3.5 h-3.5" /> },
     { id: 'scss', label: 'SCSS', icon: <FileCode2 className="w-3.5 h-3.5" /> },
