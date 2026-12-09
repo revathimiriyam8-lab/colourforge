@@ -155,6 +155,7 @@ export const DashboardView: React.FC = () => {
       <div className="w-full grid grid-cols-1 xl:grid-cols-12 gap-px bg-[#E6DFD3]">
         {/* Left Column: Recent Palettes + Recently Used Gradients */}
         <div className="xl:col-span-8 bg-[#FAF7F2] p-5 space-y-8">
+          {/* Curated and recent palette cards */}
           {/* Recent Palettes */}
           <section className="space-y-4">
             <div className="flex items-center justify-between">
