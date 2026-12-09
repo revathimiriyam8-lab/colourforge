@@ -15,6 +15,7 @@ import type { Palette } from '../types/colorforge';
 import { getNearestColorName, getReadableInk, randomStudioHex } from '../utils/colorMath';
 import { triggerFileDownload } from '../utils/exporters';
 
+/** Searchable, filterable palette library with JSON import/export. */
 export const LibraryView: React.FC = () => {
   const {
     state,
