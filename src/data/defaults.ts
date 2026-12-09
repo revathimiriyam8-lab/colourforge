@@ -1,5 +1,6 @@
 import type { ColorForgeState } from '../types/colorforge';
 
+/** LocalStorage key used to persist ColorForge studio state. */
 export const STORAGE_KEY = 'colorforge_studio_v1';
 
 export const INITIAL_STATE: ColorForgeState = {
