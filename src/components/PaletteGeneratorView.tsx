@@ -109,6 +109,7 @@ export const PaletteGeneratorView: React.FC = () => {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [harmony, swatchCount, regeneratePalette, setActiveColor]);
 
+  /** Switches harmony rule and regenerates unlocked swatches. */
   const handleRuleChange = (nextRule: HarmonyRule) => {
     setHarmony(nextRule);
     regeneratePalette(baseHex, nextRule, swatchCount, true);
