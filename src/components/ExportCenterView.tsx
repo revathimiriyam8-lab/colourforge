@@ -16,6 +16,7 @@ import {
 /** Supported export output formats. */
 type ExportFormat = 'css' | 'scss' | 'json' | 'svg' | 'png';
 
+/** Multi-format export center for CSS, SCSS, JSON, SVG, and PNG sheets. */
 export const ExportCenterView: React.FC = () => {
   const {
     state,
