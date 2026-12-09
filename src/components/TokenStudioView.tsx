@@ -61,6 +61,7 @@ export const TokenStudioView: React.FC = () => {
   );
   const activeCode = previewFormat === 'css' ? cssCode : jsonCode;
 
+  /** Exports the token set as CSS or W3C JSON. */
   const handleDownload = () => {
     if (previewFormat === 'css') {
       triggerFileDownload(cssCode, 'colorforge-tokens.css', 'text/css');
