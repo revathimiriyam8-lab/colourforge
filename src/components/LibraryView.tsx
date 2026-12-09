@@ -92,6 +92,7 @@ export const LibraryView: React.FC = () => {
     });
   };
 
+  /** Updates a single swatch HEX inside an existing palette. */
   const updateSwatchInPalette = (p: Palette, colorId: string, newHex: string) => {
     updatePalette(p.id, {
       colors: p.colors.map((c) =>
