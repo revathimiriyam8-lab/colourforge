@@ -32,6 +32,7 @@ export const TokenStudioView: React.FC = () => {
     return state.tokens.filter((t) => t.category === filterCat);
   }, [state.tokens, filterCat]);
 
+  /** Validates and adds a new design token. */
   const handleAdd = (e: React.FormEvent) => {
     e.preventDefault();
     const cleanName = slugifyName(name);
