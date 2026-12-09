@@ -83,6 +83,7 @@ const GRADIENT_PRESETS: Omit<SavedGradient, 'id' | 'createdAt'>[] = [
 
 const RADIAL_POSITIONS = ['center', 'top left', 'top', 'top right', '30% 30%', 'bottom left', 'bottom right'];
 
+/** Multi-stop linear and radial gradient builder with SVG/CSS export. */
 export const GradientStudioView: React.FC = () => {
   const {
     state,
