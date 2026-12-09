@@ -5,6 +5,7 @@ import type { TokenCategory } from '../types/colorforge';
 import { normalizeHex, slugifyName } from '../utils/colorMath';
 import { exportAsCss, exportAsJson, triggerFileDownload } from '../utils/exporters';
 
+/** Supported semantic design token categories. */
 const CATEGORIES: TokenCategory[] = ['Brand', 'Surface', 'Text', 'Border', 'Accent', 'Semantic'];
 
 export const TokenStudioView: React.FC = () => {
