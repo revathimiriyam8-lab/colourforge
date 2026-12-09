@@ -128,6 +128,7 @@ export const ColorPickerView: React.FC = () => {
     };
   }, [updateSvFromPointer]);
 
+  /** Parses and applies direct HEX input edits. */
   const handleHexChange = (val: string) => {
     setHexInput(val);
     const norm = normalizeHex(val);
