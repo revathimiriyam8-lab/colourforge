@@ -146,6 +146,7 @@ export const ColorPickerView: React.FC = () => {
     commitHex(nextHex);
   };
 
+  /** Synchronizes HSL channel slider changes across all models. */
   const handleHslChange = (channel: 'h' | 's' | 'l', val: number) => {
     const max = channel === 'h' ? 360 : 100;
     const nextHsl = { ...hsl, [channel]: clamp(val || 0, 0, max) };
