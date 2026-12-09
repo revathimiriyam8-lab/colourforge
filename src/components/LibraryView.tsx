@@ -79,6 +79,7 @@ export const LibraryView: React.FC = () => {
     showToast('Palette details updated');
   };
 
+  /** Appends a new studio color swatch to a palette. */
   const addColorToPalette = (p: Palette) => {
     if (p.colors.length >= 8) {
       showToast('Maximum 8 swatches per palette');
