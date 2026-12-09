@@ -182,6 +182,7 @@ export const INITIAL_STATE: ColorForgeState = {
       ],
     },
   ],
+  /** Starter design system tokens */
   tokens: [
     {
       id: 'tok-1',
