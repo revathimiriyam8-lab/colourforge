@@ -61,6 +61,7 @@ export const LibraryView: React.FC = () => {
     });
   }, [state.palettes, query, categoryFilter, favoritesOnly]);
 
+  /** Enters inline edit mode for a palette card. */
   const startEdit = (p: Palette) => {
     setEditingId(p.id);
     setEditName(p.name);
