@@ -40,6 +40,7 @@ export const INITIAL_STATE: ColorForgeState = {
       updatedAt: '2026-12-05T19:05:00Z',
     },
   ],
+  /** Starter curated palettes */
   palettes: [
     {
       id: 'pal-1',
