@@ -35,6 +35,7 @@ export const ConverterView: React.FC = () => {
   const [rampSteps, setRampSteps] = useState(7);
   const [variationStep, setVariationStep] = useState(14);
 
+  /** Parses HEX, RGB, or HSL input strings into studio state. */
   const handleUniversalInput = (val: string) => {
     setInputStr(val);
     const parsed = parseAnyColor(val);
