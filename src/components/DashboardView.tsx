@@ -14,6 +14,7 @@ import {
 import { useStudio } from '../context/StudioContext';
 import { buildGradientCss, getReadableInk } from '../utils/colorMath';
 
+/** Formats an ISO timestamp into a concise relative time label. */
 function formatRelativeTime(iso: string): string {
   const diffMs = Date.now() - new Date(iso).getTime();
   const mins = Math.max(1, Math.round(diffMs / 60000));
