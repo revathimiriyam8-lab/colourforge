@@ -24,6 +24,7 @@ import {
   rgbToHex,
 } from '../utils/colorMath';
 
+/** Interactive 2D SV canvas and synchronized multi-model color picker. */
 export const ColorPickerView: React.FC = () => {
   const {
     state,
