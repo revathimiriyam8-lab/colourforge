@@ -51,6 +51,7 @@ export const ConverterView: React.FC = () => {
     }
   };
 
+  /** Applies a native color picker selection. */
   const handleSwatchPick = (newHex: string) => {
     setHex(newHex);
     setInputStr(newHex);
