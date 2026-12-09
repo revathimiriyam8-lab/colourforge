@@ -174,6 +174,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     }));
   }, []);
 
+  /** Loads a saved palette into the active working palette. */
   const loadPaletteToWorkspace = useCallback(
     (palette: Palette, targetModule: ModuleId = 'generator') => {
       setState((prev) => ({
@@ -191,6 +192,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     [showToast]
   );
 
+  /** Saves or updates a palette in the library. */
   const savePalette = useCallback(
     (input: Omit<Palette, 'id' | 'createdAt' | 'updatedAt'> & { id?: string }): Palette => {
       const now = new Date().toISOString();
