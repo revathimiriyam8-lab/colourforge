@@ -199,6 +199,7 @@ export const GradientStudioView: React.FC = () => {
     if (activeStopId === id) setActiveStopId(next[0].id);
   };
 
+  /** Mirrors all stop positions across the 0-100% axis. */
   const reverseStops = () => {
     setStops((prev) => prev.map((s) => ({ ...s, position: 100 - s.position })));
   };
