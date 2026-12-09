@@ -263,6 +263,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     [showToast]
   );
 
+  /** Toggles favorite status on a saved palette. */
   const toggleFavoritePalette = useCallback((id: string) => {
     setState((prev) => ({
       ...prev,
@@ -272,6 +273,7 @@ export const StudioProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     }));
   }, []);
 
+  /** Checks whether a HEX color is in the favorites list. */
   const isColorFavorite = useCallback(
     (hex: string) => {
       const norm = normalizeHex(hex);
