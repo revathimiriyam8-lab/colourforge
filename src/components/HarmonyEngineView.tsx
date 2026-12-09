@@ -30,6 +30,7 @@ interface WheelNode {
   role: string;
 }
 
+/** Interactive HSL color wheel and geometric harmony explorer. */
 export const HarmonyEngineView: React.FC = () => {
   const { state, setActiveColor, copyText, savePalette, setWorkingPalette, showToast } = useStudio();
 
