@@ -172,6 +172,7 @@ export const GradientStudioView: React.FC = () => {
     setStops((prev) => prev.map((s) => (s.id === id ? { ...s, ...patch } : s)));
   };
 
+  /** Appends a new color stop to the gradient track. */
   const addStop = () => {
     if (stops.length >= 8) {
       showToast('Maximum 8 stops supported');
