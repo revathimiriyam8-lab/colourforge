@@ -1,33 +1,61 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+# ColorForge
 
-This contains everything you need to run your app locally.
+A color design and color system studio for designers and frontend developers.
 
-View your app in AI Studio: https://ai.studio/apps/e92af3df-53f5-478f-a282-95601a474ddc
+## Overview
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+ColorForge helps users explore color relationships, create palettes, design gradients, check accessibility contrast, and organize reusable color tokens.
 
 ## Features
 
-- Interactive Color Wheel & Harmony Engine
-- Palette Generator & Curated Library
-- Gradient Studio & WCAG Accessibility Lab
-- Design Tokens & Multi-Format Export (CSS, SCSS, JSON, SVG, PNG)
+- Interactive color picker.
+- HEX, RGB, and HSL values.
+- Color palette generator.
+- Complementary and analogous harmonies.
+- Triadic and monochromatic palettes.
+- Gradient editor.
+- Shades and tints.
+- Color contrast checker.
+- Accessibility evaluation.
+- Design token organization.
+- CSS and JSON export where supported.
 
-## Scripts
+## Technology Stack
 
-- `npm run dev` — Start Vite development server
-- `npm run build` — Build production bundle
-- `npm run lint` — Run TypeScript type check (`tsc --noEmit`)
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS 4
+- Node.js and Express
+- Motion
+- Lucide React
+
+## Installation
+
+```bash
+git clone https://github.com/revathimiriyam8-lab/colourforge.git
+cd colourforge
+npm install
+npm run dev
+```
+
+## Development Commands
+
+```bash
+npm run build
+npm run preview
+npm run lint
+```
+
+## Workflow
+
+Choose a base color, explore harmonies, build a palette, test contrast, organize design tokens, and export your color system.
+
+## Accessibility
+
+Contrast ratios are useful checks but do not replace a complete accessibility evaluation. Review typography, focus indicators, interaction states, and non-color visual cues.
+
+## License
+
+This project is distributed under the MIT license. See the repository's `LICENSE` file for details.
